@@ -1,0 +1,19 @@
+# Bot Dependencies for Last Z: Survival Shooter
+
+# MEmu emulator control
+pymemuc>=1.2.0
+
+# Image processing and computer vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# OCR for text detection
+pytesseract>=0.3.10
+
+# Logging and utilities
+loguru>=0.7.0
+python-dotenv>=1.0.0
+
+# Configuration management
+pyyaml>=6.0.0
